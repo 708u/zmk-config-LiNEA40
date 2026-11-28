@@ -90,10 +90,10 @@
 
         default_layer {
             bindings = <
-&none               &kp W         &kp E               &kp R    &kp T                                           &kp Y                   &kp U  &kp I                &kp O          &none
-&kp A               &kp S         &kp D               &kp F    &kp G                                           &kp H                   &kp J  &kp K                &kp L          &kp BACKSPACE
-&mt LEFT_SHIFT F12  &kp X         &kp C               &kp V    &kp B                                           &kp N                   &kp M  &kp P                &kp Z          &td_ctrl_q_to_shift
-&none               &kp LEFT_WIN  &mt LEFT_ALT GRAVE  &kp INS  &lt 2 SPACE  &lt 3 TAB    &mt RIGHT_ALT ESCAPE  &mt LEFT_COMMAND ENTER         &lt 6 RIGHT_BRACKET  &kp BACKSLASH  &none
+&none               &kp W         &kp E               &kp R              &kp T                                           &kp Y                   &kp U  &kp I                &kp O          &none
+&kp A               &kp S         &kp D               &kp F              &kp G                                           &kp H                   &kp J  &kp K                &kp L          &kp BACKSPACE
+&mt LEFT_SHIFT F12  &kp X         &kp C               &kp V              &kp B                                           &kp N                   &kp M  &kp P                &kp Z          &td_ctrl_q_to_shift
+&none               &kp LEFT_WIN  &mt LEFT_ALT GRAVE  &kp LS(LA(LCTRL))  &lt 2 SPACE  &lt 3 TAB    &mt RIGHT_ALT ESCAPE  &mt LEFT_COMMAND ENTER         &lt 6 RIGHT_BRACKET  &kp BACKSLASH  &none
             >;
 
             sensor-bindings = <&mouse_scrl SCRL_DOWN SCRL_UP>;
@@ -115,8 +115,8 @@
         MARK {
             bindings = <
 &trans  &kp LS(NUMBER_1)  &kp LS(NUMBER_2)  &kp LS(NUMBER_3)        &kp LS(NUMBER_4)                    &kp LS(NUMBER_5)  &kp RS(NUMBER_6)  &kp LS(NUMBER_7)  &kp LS(NUMBER_8)  &trans
-&trans  &kp KP_NUMBER_4   &kp KP_NUMBER_5   &mt LEFT_COMMAND ENTER  &kp SEMICOLON                       &kp LEFT_ARROW    &kp DOWN          &kp UP_ARROW      &kp RIGHT         &trans
-&mo 5   &kp KP_NUMBER_1   &kp KP_NUMBER_2   &kp APOS                &kp SQT                             &trans            &kp LANG2         &kp LANG1         &trans            &trans
+&mo 5   &kp KP_NUMBER_4   &kp KP_NUMBER_5   &mt LEFT_COMMAND ENTER  &kp SEMICOLON                       &kp LEFT_ARROW    &kp DOWN          &kp UP_ARROW      &kp RIGHT         &trans
+&trans  &kp KP_NUMBER_1   &kp KP_NUMBER_2   &kp APOS                &kp SQT                             &trans            &kp LANG2         &kp LANG1         &trans            &trans
 &trans  &trans            &trans            &trans                  &trans            &trans    &trans  &trans                              &trans            &trans            &trans
             >;
 
