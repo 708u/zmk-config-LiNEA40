@@ -1,4 +1,6 @@
 #include "LiNEA40.dtsi"
+#include <input/processors.dtsi>
+#include <behaviors/input_gestures_accel.dtsi>
 &default_transform {
     col-offset = <6>;
 };
@@ -63,6 +65,16 @@
     };
 };
 
+&pointer_accel {
+    input-type = <INPUT_EV_REL>;
+    track-remainders;
+    min-factor = <1000>;
+    max-factor = <3000>;
+    speed-threshold = <1200>;
+    speed-max = <6000>;
+    acceleration-exponent = <2>;
+};
+
 / {
     zip_mouse_layer: zip_mouse_layer {
         compatible = "zmk,input-processor-temp-layer";
@@ -75,5 +87,5 @@
 &trackball_listener {
     status = "okay";
     device = <&trackball>;
-    input-processors = <&zip_mouse_layer 1 300>;
+    input-processors = <&pointer_accel>, <&zip_mouse_layer 1 300>;
 };
